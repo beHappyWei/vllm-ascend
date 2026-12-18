@@ -1,0 +1,20 @@
+vllm_ascend/distributed/eplb/eplb_state.py
+  h_1a0c846dfa1efb 819-823,826
+tests/ut/distributed/eplb/test_policy_load_stats.py
+  h_1a0c846dfa1efb 184-234
+tests/ut/models/test_deepseek_v41_dspark_eplb.py
+  h_1a0c846dfa1efb 1-66
+vllm_ascend/models/deepseek_v41/dspark.py
+  h_1a0c846dfa1efb 520
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "41b7e709607f67910e8903f78aec17e366699bd8",
+  "prompts": {},
+  "humans": {
+    "h_1a0c846dfa1efb": {
+      "author": "Li Hefei <942697235@qq.com>"
+    }
+  }
+}
