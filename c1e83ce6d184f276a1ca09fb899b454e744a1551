@@ -1,0 +1,17 @@
+docs/source/locale/zh_CN/LC_MESSAGES/user_guide/feature_guide/expert_parallelism_load_balancer.po
+  h_242c6afc3d247c 668-900
+  h_242c6afc3d247c 183
+docs/source/user_guide/feature_guide/expert_parallelism_load_balancer.md
+  h_242c6afc3d247c 252-402
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "c1e83ce6d184f276a1ca09fb899b454e744a1551",
+  "prompts": {},
+  "humans": {
+    "h_242c6afc3d247c": {
+      "author": "weizenghui <w30040475@china.huawei.com>"
+    }
+  }
+}
