@@ -1,0 +1,16 @@
+tests/ut/distributed/eplb/test_workspace_copy.py
+  h_97dd85fa7a7ebe 64-73
+vllm_ascend/distributed/eplb/workspace_copy.py
+  h_97dd85fa7a7ebe 13,23,25-30,121-123,125-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "dc3992019d5cca9cf5014a63b178f1bf24061aa1",
+  "prompts": {},
+  "humans": {
+    "h_97dd85fa7a7ebe": {
+      "author": "beHappyWei <6239629+beHappyWei@users.noreply.github.com>"
+    }
+  }
+}
