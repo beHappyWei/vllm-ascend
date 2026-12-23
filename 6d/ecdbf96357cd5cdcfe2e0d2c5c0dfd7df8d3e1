@@ -1,0 +1,16 @@
+tests/e2e/pull_request/one_card/test_eplb_workspace_copy.py
+  h_97dd85fa7a7ebe 9
+tests/ut/patch/platform/test_patch_eplb.py
+  h_97dd85fa7a7ebe 1295-1300
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "6decdbf96357cd5cdcfe2e0d2c5c0dfd7df8d3e1",
+  "prompts": {},
+  "humans": {
+    "h_97dd85fa7a7ebe": {
+      "author": "beHappyWei <6239629+beHappyWei@users.noreply.github.com>"
+    }
+  }
+}
