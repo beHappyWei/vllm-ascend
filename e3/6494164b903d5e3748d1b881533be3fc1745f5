@@ -1,0 +1,26 @@
+vllm_ascend/patch/platform/patch_eplb.py
+  h_1a0c846dfa1efb 23,46,1015-1034,1040
+vllm_ascend/distributed/eplb/workspace_copy.py
+  h_1a0c846dfa1efb 1-120
+tests/ut/patch/platform/test_patch_eplb.py
+  h_1a0c846dfa1efb 1252-1326
+vllm_ascend/patch/__init__.py
+  h_1a0c846dfa1efb 213-214,219-223,229-235,238-240,247-248
+tests/e2e/pull_request/one_card/test_eplb_workspace_copy.py
+  h_1a0c846dfa1efb 1-146
+tests/ut/distributed/eplb/test_workspace_copy.py
+  h_1a0c846dfa1efb 1-153
+.github/workflows/configs/estimated_times.yaml
+  h_1a0c846dfa1efb 215
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "e36494164b903d5e3748d1b881533be3fc1745f5",
+  "prompts": {},
+  "humans": {
+    "h_1a0c846dfa1efb": {
+      "author": "Li Hefei <942697235@qq.com>"
+    }
+  }
+}
