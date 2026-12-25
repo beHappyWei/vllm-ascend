@@ -1,0 +1,14 @@
+release_notes/fragments/27879.yaml
+  h_97dd85fa7a7ebe 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "6fc25516525d5792fb53aa463bead6dfb6be6083",
+  "prompts": {},
+  "humans": {
+    "h_97dd85fa7a7ebe": {
+      "author": "beHappyWei <6239629+beHappyWei@users.noreply.github.com>"
+    }
+  }
+}
