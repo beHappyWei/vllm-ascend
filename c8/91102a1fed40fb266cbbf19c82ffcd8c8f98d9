@@ -1,0 +1,18 @@
+tests/e2e/pull_request/one_card/test_eplb_workspace_copy.py
+  h_97dd85fa7a7ebe 129-148
+tests/ut/distributed/eplb/test_workspace_copy.py
+  h_97dd85fa7a7ebe 135-148,175-193
+vllm_ascend/distributed/eplb/workspace_copy.py
+  h_97dd85fa7a7ebe 18,51-79,90-94,118-120,132-136
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "c891102a1fed40fb266cbbf19c82ffcd8c8f98d9",
+  "prompts": {},
+  "humans": {
+    "h_97dd85fa7a7ebe": {
+      "author": "beHappyWei <6239629+beHappyWei@users.noreply.github.com>"
+    }
+  }
+}
